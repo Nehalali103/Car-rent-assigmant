@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* utily class */
+.flex {
+    display: flex;
+}
+
+ul{
+    list-style: none;
+}
+
+
+
+.top-banner {
+    background-color: #005085;
+    height: 60px;
+    align-items: center;
+    position: relative;
+    justify-content: space-between;
+}
+
+.top-dropdown {
+    margin: 0 40px;
+    padding: 0 20px;
+    font-size: 20px;
+    color: white;
+}
+
+.top-dropdown>img {
+    width: 24px;
+    position: absolute;
+    top: 18px;
+    left: 30px;
+}
+
+.dropdown {
+    gap: 40px;
+    padding: 0 20px;
+    margin: 0 40px;
+    position: relative;
+}
+
+.top-dropdown2>img {
+    width: 25px;
+    position: absolute;
+    top: -1px;
+    right: 240px;
+}
+
+.top-dropdown2>p {
+    color: white;
+    font-size: 20px;
+}
+
+.top-dropdown3>img {
+    width: 25px;
+    position: absolute;
+    top: 0;
+    right: 145px;
+}
+
+.top-dropdown3 {
+    font-size: 20px;
+    color: white;
+}
+
+.top-dropdown4 {
+    color: white;
+    font-size: 20px;
+}
+
+header {
+    padding: 25px 40px;
+    align-content: center;
+    justify-content: space-between;
+}
+
+.fa-solid {
+    color: #005085;
+    font-size: 30px;
+}
+
+.text-color {
+    font-size: 30px;
+    color:#1aa9e5;
+    /* font-weight: 700; */
+    /* font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+}
+
+.nav-list>select{
+    border: none;
+}
+
+.nav-ul {
+    margin-top: 16px;
+}
