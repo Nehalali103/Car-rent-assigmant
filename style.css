@@ -13,13 +13,20 @@ body {
     display: flex;
 }
 
-ul{
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+}
+
+ul {
     list-style: none;
 }
 
 
 
 .top-banner {
+    padding: 0 40px;
     background-color: #005085;
     height: 60px;
     align-items: center;
@@ -28,8 +35,7 @@ ul{
 }
 
 .top-dropdown {
-    margin: 0 40px;
-    padding: 0 20px;
+    margin: 0 25px;
     font-size: 20px;
     color: white;
 }
@@ -38,13 +44,11 @@ ul{
     width: 24px;
     position: absolute;
     top: 18px;
-    left: 30px;
+    left: 35px;
 }
 
 .dropdown {
     gap: 40px;
-    padding: 0 20px;
-    margin: 0 40px;
     position: relative;
 }
 
@@ -52,7 +56,7 @@ ul{
     width: 25px;
     position: absolute;
     top: -1px;
-    right: 240px;
+    right: 220px;
 }
 
 .top-dropdown2>p {
@@ -64,7 +68,7 @@ ul{
     width: 25px;
     position: absolute;
     top: 0;
-    right: 145px;
+    right: 125px;
 }
 
 .top-dropdown3 {
@@ -78,8 +82,10 @@ ul{
 }
 
 header {
-    padding: 25px 40px;
-    align-content: center;
+    height: 90px;
+    /* background-color: blue; */
+    padding: 0 35px;
+    align-items: center;
     justify-content: space-between;
 }
 
@@ -89,16 +95,70 @@ header {
 }
 
 .text-color {
-    font-size: 30px;
-    color:#1aa9e5;
-    /* font-weight: 700; */
-    /* font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+    color: #1aa9e5;
+    font-size: 32px;
+    font-weight: 600;
 }
 
-.nav-list>select{
+.nav-select {
+    gap: 30px;
+}
+
+.nav-select>select {
     border: none;
+    font-size: 16px;
 }
 
-.nav-ul {
-    margin-top: 16px;
+.btn-link>a {
+    font-size: 18px;
 }
+
+.btn-link>button {
+    padding: 12px 28px;
+    color: white;
+    background-color: #1aa9e5;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.hero-section {
+    height: 100vh;
+    background-color: #f5f6fb;
+    background-image: url(https://smit-classtest.netlify.app/assets/images/HeroCar.png);
+    background-repeat: no-repeat;
+    background-position: right;
+    align-items: center;
+    padding: 0 35px;
+}
+
+.hero-contant {
+    width: 500px;
+}
+
+.hero-contant>h2 {
+    line-height: 50px;
+    font-size: 30px;
+}
+
+.hero-contant>h1 {
+    font-size: 50px;
+    line-height: 60px;
+}
+
+.hero-contant>p {
+    margin: 30px 0;
+}
+
+
+.wrapper-sam {
+    height: 80vh;
+}
+
+.search-box {
+    height: 100px;
+    width: 1200px;
+    margin: 0 auto;
+    background-color: aquamarine;
+}
+
