@@ -160,5 +160,69 @@ header {
     width: 1200px;
     margin: 0 auto;
     background-color: aquamarine;
+    align-items: center;
 }
 
+
+.search {
+    padding: 25px;
+    background-color: blanchedalmond;
+}
+
+.search>input {
+    border: none;
+}
+
+.search>input:focus {
+    border: none
+}
+
+
+.fa-magnifying-glass {
+    font-size: 20px;
+}
+
+.sec-box-2 {
+    padding: 0 70px;
+    position: relative;
+}
+
+.sec-box-2-iron {
+    /* height: 10px; */
+    /* background-color: chocolate; */
+    padding: 25px;
+    border-left: 1px solid black;
+}
+
+.sec-box-2-data {
+    padding: 25px 0;
+}
+
+.fa-calendar-days {
+    font-size: 23px;
+    position: absolute;
+    right: 154px;
+    top: 34px;
+}
+
+.sec-box-2-text {
+    line-height: 25px;
+}
+
+.sec-box-3 {
+    /* background-color: blueviolet; */
+
+}
+
+.sec-box-3-time {
+    padding: 25px 20px;
+    border-left: 1px solid black;
+}
+
+.fa-clock {
+    font-size: 25px;
+}
+
+.sec-box-3-text{
+    padding: 22px 0;
+}
