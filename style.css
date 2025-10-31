@@ -156,17 +156,20 @@ header {
 }
 
 .search-box {
+    cursor: pointer;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+    border-radius: 7px;
     height: 100px;
     width: 1200px;
     margin: 0 auto;
-    background-color: aquamarine;
+    /* background-color: aquamarine; */
     align-items: center;
 }
 
 
 .search {
     padding: 25px;
-    background-color: blanchedalmond;
+    /* background-color: blanchedalmond; */
 }
 
 .search>input {
@@ -223,6 +226,22 @@ header {
     font-size: 25px;
 }
 
-.sec-box-3-text{
+.sec-box-3-text {
     padding: 22px 0;
+}
+
+.why-us {
+    margin-top: 120px;
+    padding: 40px;
+}
+
+.gradient {
+    background-clip: text;
+    color: transparent;
+    background-image: linear-gradient(to right, #e65425, #e96d2a, #ec8334, #ee9841, #f0Ab51, #ee9841, #ec8334, #e96d2a, #e65425, #e96d2a, #ec8334, #ee9841, #f0Ab51);
+}
+
+.why-us-card {
+    margin-top: 100px;
+    padding: 40px;
 }
